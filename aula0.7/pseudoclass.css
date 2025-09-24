@@ -1,0 +1,14 @@
+a:active{
+    color: plum;
+}
+
+input:focus{
+    background-color:black ;
+    color: greenyellow;
+}
+
+a:hover{
+    color: brown;
+    font-size: 20px;
+    font-size: 700;
+}

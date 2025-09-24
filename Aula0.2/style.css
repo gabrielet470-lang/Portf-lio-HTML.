@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(255, 0, 0);
+    color: rgb(235, 235, 235);
+
+
+}
+p{
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+font-size: larger;
+text-align: center;
+}
+
+h1 {
+  font-family: "Story Script", sans-serif;
+  font-weight: 40px;
+  text-align: center;
+  text-shadow: -10px 10px 10px rgb(104, 10, 10);
+}
+h2{
+    font-size: 30px;
+    font-weight: 400;
+  font-style: normal;
+  font-size: 40px;
+}
+article{
+    font-style: oblique;
+    text-align: right;
+}
+
+span{
+  font-weight: 200;
+  text-align: justify;
+}

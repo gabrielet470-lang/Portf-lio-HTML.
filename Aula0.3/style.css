@@ -1,0 +1,49 @@
+p {
+    text-indent: 22px;
+}
+
+.citacao {
+    font-style: italic;
+    text-align: right;
+    font-size: 14px;
+    color: rgb(29, 23, 23);
+    
+}
+.descricao{
+    font-style: italic;
+    text-align:center ;
+    color: rgb(146, 40, 245);
+}
+body{
+    background-color: rgba(250, 121, 243, 0.562);
+}
+h1{
+    color: rgb(93, 4, 153);
+    text-shadow: 10px 10px 10px purple
+}
+span.autor{
+    text-align: center;
+    font-size: 20px ;
+    color: rgb(38, 12, 61);
+    line-height: 140%;
+    display: block;
+}
+
+.cortexto{
+    color: rgb(255, 0, 128);
+    background-color: rgb(241, 128, 245);
+}
+
+#titulo{
+    color: rgba(167, 9, 230, 0.856);
+
+    
+}
+nav > ol> li> a {
+text-decoration: none;
+color: rgb(149, 119, 177);
+}
+
+
+
+

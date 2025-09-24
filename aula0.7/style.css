@@ -1,0 +1,33 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: solid 1px rgb(0, 0, 0);
+    margin: 10px;
+}
+
+.box1{
+background-color: blueviolet;
+display: block;
+
+}
+
+.box2{
+    background-color: rgb(255, 0, 0);
+    display: inline;
+}
+
+.box3{
+    background-color: rgba(255, 230, 0, 0.651);
+    display: inline-block;
+
+}
+
+.box4{
+    background-color: aqua;
+   display: none;
+}
+
+ /* display - block - height/width
+    display - inline - elementos alinhados - não permite height/width
+    display: inline-block - permite alterar height/width e vai alinhar os elementos
+    display - none - remover um item da tela; */

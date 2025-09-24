@@ -1,0 +1,32 @@
+
+h1,p{
+    color: rgb(221, 53, 53);
+}
+*{
+    background-color: rgb(255, 255, 255);
+    color: rgb(255, 255, 255);
+}
+
+
+figure{
+   border: 5px darkred;
+   border-radius: 20px;
+   height: 400px;
+   width:600px;
+   text-align: center;
+   margin: auto;
+
+
+   /* darkred; */
+    /* border-right: 50px rgb(255, 0, 0);
+    border-bottom: 50px rgb(255, 0, 191);
+    border-left: border-top: 50px  50px rgb(161, 127, 127); */
+}
+
+img{
+    height: 300px;
+}
+
+figcaption{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

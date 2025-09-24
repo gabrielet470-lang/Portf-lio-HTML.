@@ -1,0 +1,28 @@
+body{
+    background-image: url('../inter_gabi-removebg-preview.png');
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-attachment: scroll;
+}
+
+.box1{
+    height: 100vh;
+}
+
+
+.box2{
+    height: 100vh;
+}
+
+
+.box3{
+    height: 100vh;
+}
+
+
+p{
+    text-align: center;
+    line-height: 200%;
+    font-size: 20px;
+}
+

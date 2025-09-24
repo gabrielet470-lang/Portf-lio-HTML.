@@ -1,0 +1,20 @@
+.box{
+    height: 150px;
+    width: 150px;
+    border: solid 1px rebeccapurple;
+    margin: 10px;
+}
+
+.box1{
+    background-color: blueviolet;
+    border: double 5px orange;
+    padding: 5px;
+    box-sizing: content-box;
+}
+
+.box2{
+    background-color: rgb(49, 226, 43);
+    border: double 5px rgb(0, 247, 255);
+    padding: 5px;
+    box-sizing: border-box;
+}

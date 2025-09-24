@@ -1,0 +1,47 @@
+.box {
+    height: 250px;
+    width: 250px;
+    border: double 2px rgb(0, 0, 0);
+    margin: 8px;
+    padding: 20px;
+    display: inline-block;
+}
+
+.box1 {
+
+    background-color: rgb(255, 0, 0);
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+}
+
+.box2 {
+    background-color: rgb(0, 17, 255);
+    margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px;
+}
+
+.box3{
+    background-color: rgb(253, 152, 0);
+    margin: 10px 20px 30px 40px;
+    /* margin-top: 10px;
+    margin-right: 20px;
+    margin-bottom: 30px;
+    margin-left: 40px; */
+}
+
+
+
+
+
+/* a {
+    right: 40px;
+    padding: 90px;
+}
+
+nav {
+    background-color: rgba(157, 70, 238, 0.644);
+} */

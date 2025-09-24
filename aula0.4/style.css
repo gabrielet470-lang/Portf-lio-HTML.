@@ -1,0 +1,29 @@
+body{
+background-color: rgb(255, 255, 255);
+background-image: url('./img/download.png');
+background-repeat: no-repeat;
+background-size: 100%;
+background-attachment: fixed;
+
+color: rgb(255, 10, 10);
+}
+
+.box1{
+height: 100vh;
+}
+
+.box2{
+height: 100vh;
+/* background: #a10000;
+background: linear-gradient(90deg, rgba(161, 0, 0, 1) 0%, rgba(253, 29, 29, 1) 50%, rgba(255, 252, 252, 1) 100%); */
+
+}
+
+.box3{
+height: 100vh;
+
+}
+
+img{
+filter: drop-shadow(10px 10px 5px rgb(255, 255, 255));
+}
